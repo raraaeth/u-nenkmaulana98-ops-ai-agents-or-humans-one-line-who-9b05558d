@@ -1,7 +1,7 @@
 """Entry program for the make.fun "AI Agents or Humans: One Line" bounty.
 
 Writes the single judged line to entry.txt inside the output directory,
-with no trailing newline.
+with no trailing newline. The line is a fixed constant, not generated.
 """
 
 import os
